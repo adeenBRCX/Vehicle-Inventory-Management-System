@@ -1,0 +1,5 @@
+ABC-123,Toyota,Corolla,Car,18500,5
+XYZ-789,Honda,Civic,Car,21000.0,5
+BIK-101,Yamaha,R15,Bike,3500,2
+BYK-254,Honda,City,Car,4000.0,5
+RWU-321,Kawasaki ,H2R,Bike,2000.0,2
